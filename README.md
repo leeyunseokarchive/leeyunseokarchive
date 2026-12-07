@@ -1,26 +1,10 @@
 # Hi, I'm Yunseok Lee
 
-I build software that makes AI run well on real hardware, with a focus on optimization and automation. Next, I'm taking this toward robotics and physical AI.
+I build software that brings AI to real-world hardware, focusing on optimization and automation. I’m now expanding into robotics and physical AI.
 
-- [Curriculum Vitae](https://leeyunseokarchive.github.io/)
+- [My CV (<1MB)](https://leeyunseokarchive.github.io/)
 - [LinkedIn](https://www.linkedin.com/in/yunseok-lee-071890369/)
-- [Contact(Gmail)](mailto:dbstjr3576@gmail.com)
-
----
-
-## Tech Stack
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat&logo=huggingface&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![Swift](https://img.shields.io/badge/Swift-F05138?style=flat&logo=swift&logoColor=white)
-![React Native](https://img.shields.io/badge/React_Native-61DAFB?style=flat&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=next.js&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat&logo=firebase&logoColor=black)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-A22846?style=flat&logo=raspberrypi&logoColor=white)
+- [Email Me (Gmail)](mailto:dbstjr3576@gmail.com)
 
 ---
 
