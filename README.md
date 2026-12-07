@@ -2,7 +2,6 @@
 
 I build software that makes AI run well on real hardware, with a focus on optimization and automation. Next, I'm taking this toward robotics and physical AI.
 
-- AI undergrad at Chungnam National University (double major in Convergence Computing), graduating Feb 2028
 - [Curriculum Vitae](https://leeyunseokarchive.github.io/)
 - [LinkedIn](https://www.linkedin.com/in/yunseok-lee-071890369/)
 - [Contact(Gmail)](mailto:dbstjr3576@gmail.com)
